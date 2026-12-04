@@ -43,4 +43,4 @@ npx serve .        # or: python -m http.server 8080
 
 ## Made by Genzineers
 
-Want to learn to build and launch tools and products like this? → **[thepotentialdropout.com](https://thepotentialdropout.com/?utm_source=github&utm_medium=readme&utm_campaign=env-scanner)** · **[potentialdropout.com](https://potentialdropout.com/?utm_source=github&utm_medium=readme&utm_campaign=env-scanner)** · **[genzineers.com](https://genzineers.com/?utm_source=github&utm_medium=readme&utm_campaign=env-scanner)**
+Want to learn to build and launch tools and products like this? → **[thepotentialdropout.com](https://thepotentialdropout.com/?utm_source=github&utm_medium=readme&utm_campaign=env-scanner)** · **[genzineers.com](https://genzineers.com/?utm_source=github&utm_medium=readme&utm_campaign=env-scanner)**
